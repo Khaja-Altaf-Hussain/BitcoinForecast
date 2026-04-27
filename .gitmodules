@@ -1,0 +1,3 @@
+[submodule "BitForecast1"]
+	path = BitForecast1
+	url = https://github.com/bader786/BitForecast.git
